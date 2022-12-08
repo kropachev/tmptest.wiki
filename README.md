@@ -1,6 +1,6 @@
 # tmptest
 
-Docs readme, hello
+Wiki readme
 
 From docs folder
 Once more
