@@ -2,7 +2,7 @@
 
 Wiki readme
 
-w1
+wiki
 
 Once more
 
