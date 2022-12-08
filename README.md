@@ -1,11 +1,6 @@
 # tmptest
 
-### Wiki changes
-once again
-
-and now from wiki
-
-Docs readme
+Docs readme, hello
 
 From docs folder
 Once more
