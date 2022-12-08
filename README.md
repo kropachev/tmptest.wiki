@@ -1,5 +1,7 @@
 # tmptest
 
+and now from wiki
+
 Docs readme
 
 From docs folder
